@@ -2,3 +2,6 @@ cheriotchi-autonome.html
 data/
 
 cheriotchi-artefact.html
+
+# copies de travail temporaires des agents
+.claude/worktrees/
